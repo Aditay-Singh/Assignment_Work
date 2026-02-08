@@ -1,1 +1,0 @@
-# Aditay-Singh-ServerSide-VeidalLabs-Assignment
