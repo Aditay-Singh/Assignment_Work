@@ -5,6 +5,10 @@
 ## Overview
 
 This project is a backend service for **Learn with Jiji**, an AI-powered learning companion.
+
+https://github.com/user-attachments/assets/6f5aaffc-b791-4182-b7f2-18a435892e5f
+
+
 The backend handles user queries, fetches relevant learning resources (PPTs and videos), and returns a structured response consumable by a frontend application.
 
 
